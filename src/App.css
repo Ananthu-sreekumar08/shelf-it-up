@@ -14,7 +14,7 @@
   justify-content: space-between;
   gap: 16px;
   padding: 14px clamp(16px, 4vw, 40px);
-  background: rgba(13, 15, 20, 0.78);
+  background: rgba(13, 25, 54, 0.78);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--border);
@@ -35,7 +35,7 @@
   height: 10px;
   border-radius: 50%;
   background: var(--accent);
-  box-shadow: 0 0 12px rgba(255, 71, 87, 0.7);
+  box-shadow: 0 0 12px rgba(71, 255, 191, 0.7);
 }
 
 .nav-links {
@@ -270,13 +270,11 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(
-    to bottom,
-    rgba(0, 0, 0, 0.32) 0%,
-    rgba(0, 0, 0, 0) 30%,
-    rgba(0, 0, 0, 0) 65%,
-    rgba(13, 15, 20, 0.65) 100%
-  );
+  background: linear-gradient(to bottom,
+      rgba(0, 0, 0, 0.32) 0%,
+      rgba(0, 0, 0, 0) 30%,
+      rgba(0, 0, 0, 0) 65%,
+      rgba(13, 15, 20, 0.65) 100%);
   pointer-events: none;
 }
 
